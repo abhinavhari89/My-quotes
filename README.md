@@ -1,4 +1,4 @@
-# My-quotes# Original Quote by Abhinav Hari
+# Original Quote by Abhinav Hari
 
 “Not knowing your own strength is the greatest weakness an enemy can exploit.”
 
